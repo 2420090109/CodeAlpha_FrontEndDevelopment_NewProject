@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2 class="title">🌟 My Image Gallery 🌟</h2>
+
+  <!-- Responsive Gallery -->
+  <div class="gallery">
+    <!-- Add as many images as needed -->
+    <img src="https://picsum.photos/id/1015/600/400" alt="Image 1">
+    <img src="https://picsum.photos/id/1016/600/400" alt="Image 2">
+    <img src="https://picsum.photos/id/1021/600/400" alt="Image 3">
+    <img src="https://picsum.photos/id/1025/600/400" alt="Image 4">
+    <img src="https://picsum.photos/id/1031/600/400" alt="Image 5">
+    <img src="https://picsum.photos/id/1035/600/400" alt="Image 6">
+    <img src="https://picsum.photos/id/1040/600/400" alt="Image 7">
+    <img src="https://picsum.photos/id/1045/600/400" alt="Image 8">
+    <img src="https://picsum.photos/id/1050/600/400" alt="Image 9">
+    <img src="https://picsum.photos/id/1055/600/400" alt="Image 10">
+    <img src="https://picsum.photos/id/1060/600/400" alt="Image 11">
+    <img src="https://picsum.photos/id/1065/600/400" alt="Image 12">
+    <img src="https://picsum.photos/id/1070/600/400" alt="Image 13">
+    <img src="https://picsum.photos/id/1080/600/400" alt="Image 14">
+    <img src="https://picsum.photos/id/1020/600/400" alt="Image 15">
+  </div>
+
+  <!-- Lightbox Slider -->
+  <div class="lightbox" id="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <span class="prev" onclick="changeImage(-1)">&#10094;</span>
+    <img id="lightbox-img" class="zoomed">
+    <span class="next" onclick="changeImage(1)">&#10095;</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
